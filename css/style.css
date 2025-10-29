@@ -1,0 +1,83 @@
+
+
+
+:root {
+    --lwa-green: #006a4e; /* Bangladesh Flag Green */
+    --lwa-red: #f42a41;   /* Bangladesh Flag Red */
+    --lwa-dark: #212529;
+    --lwa-light-gray: #f8f9fa;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* --- Navigation Bar --- */
+.lwa-brand {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.lwa-brand-red {
+    color: var(--lwa-red);
+}
+.lwa-brand-green {
+    color: var(--lwa-green);
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+}
+.navbar .nav-link.active {
+    color: var(--lwa-green) !important;
+    font-weight: 700;
+}
+.btn-success {
+    background-color: var(--lwa-green);
+    border-color: var(--lwa-green);
+}
+.btn-success:hover {
+    background-color: #004a37;
+    border-color: #004a37;
+}
+.btn-outline-success {
+    color: var(--lwa-green);
+    border-color: var(--lwa-green);
+}
+.btn-outline-success:hover,
+.btn-outline-success.active {
+    background-color: var(--lwa-green);
+    color: #fff;
+}
+
+/* --- Homepage Hero --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1920x800.png?text=Liberation+War+Scene');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+/* --- Gallery Page --- */
+.gallery-img {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--lwa-dark);
+}
+footer a {
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
